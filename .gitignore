@@ -1,0 +1,6 @@
+# Dados descarregados e estado das corridas
+nasa_power_data/
+*.pkl
+
+__pycache__/
+.venv/
