@@ -2,7 +2,7 @@
 
 Script em Python que descarrega dados climáticos diários da [NASA POWER](https://power.larc.nasa.gov/) (Prediction Of Worldwide Energy Resources) para qualquer país. Para cada área e cada variável cria um CSV, um gráfico, um gráfico interativo e um relatório em PDF.
 
-![Capa](linkedin/capa_link_1200x627.png)
+![Capa](imagens/capa.png)
 
 ## O que faz
 
